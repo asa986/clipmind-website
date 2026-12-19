@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ClipMind AI - An AI-powered learning and productivity application.">
+  <title>ClipMind AI</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      color: #242424;
+      line-height: 1.7;
+    }
+    main {
+      max-width: 760px;
+      margin: 90px auto;
+      padding: 40px 24px;
+      background: white;
+      border-radius: 18px;
+      text-align: center;
+      box-shadow: 0 8px 30px #0000000d;
+    }
+    h1 { color: #315f91; }
+    a { color: #315f91; }
+    footer { margin-top: 40px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>ClipMind AI</h1>
+    <h2>Learn, organize, and understand.</h2>
+    <p>
+      ClipMind AI is an AI-powered learning and productivity
+      application designed to help users organize information,
+      understand documents, and discover relevant educational
+      visual references.
+    </p>
+    <p>
+      The application may display links to external educational
+      resources and original content sources to help users
+      explore information.
+    </p>
+    <footer>
+      <a href="privacy.html">Privacy Policy</a>
+    </footer>
+  </main>
+</body>
+</html>
